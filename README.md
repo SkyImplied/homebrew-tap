@@ -15,6 +15,8 @@ Or install directly in one command:
 brew install --cask SkyImplied/tap/quickdoc
 ```
 
+> Note: On Homebrew 7+, Homebrew may ask you to trust third-party taps first (`brew trust skyimplied/tap`).
+
 ## Upgrade
 
 ```bash

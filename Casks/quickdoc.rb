@@ -1,6 +1,6 @@
 cask "quickdoc" do
-  version "1.8.8"
-  sha256 "23859d89acef43c5aff524dbd543cc5687ccf18748eef3744edc3758de3a0fa9"
+  version "1.8.9"
+  sha256 "bc9b1e6a7705a07ffcdfb4ec65e48e317622e917947546d7fb862da83b75b33e"
 
   url "https://github.com/SkyImplied/QuickDoc/releases/download/v#{version}/QuickDoc-#{version}.dmg"
   name "QuickDoc"
